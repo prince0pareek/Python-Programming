@@ -1,0 +1,9 @@
+{
+    "name" : "Prince",
+    "isTeacher" : false,
+    "address" : {
+        "city" : "Mgrah",
+        "country" : "India"
+    },
+    "subject" : ["python","aiml"]
+}  
